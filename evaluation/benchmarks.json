@@ -1,0 +1,9 @@
+{
+  "_note": "Illustrative seed scores only. Replace with measured scores from your labelled benchmark set before making research claims.",
+  "general": {"mock": 0.50, "openai": 0.82, "gemini": 0.80, "claude": 0.81, "groq": 0.76},
+  "factual": {"mock": 0.40, "openai": 0.82, "gemini": 0.84, "claude": 0.80, "groq": 0.76},
+  "reasoning": {"mock": 0.40, "openai": 0.88, "gemini": 0.83, "claude": 0.86, "groq": 0.75},
+  "code": {"mock": 0.40, "openai": 0.86, "gemini": 0.80, "claude": 0.88, "groq": 0.78},
+  "creative": {"mock": 0.45, "openai": 0.82, "gemini": 0.80, "claude": 0.85, "groq": 0.75},
+  "structured": {"mock": 0.40, "openai": 0.84, "gemini": 0.82, "claude": 0.81, "groq": 0.75}
+}

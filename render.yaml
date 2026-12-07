@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: routelab-api
+    runtime: docker
+    dockerContext: .
+    dockerfilePath: ./backend/Dockerfile
+    healthCheckPath: /health
+    plan: free
+    envVars:
+      - key: DEFAULT_MODEL
+        value: mock
+      - key: ENVIRONMENT
+        value: production
+      - key: AUTH_SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: https://routelab-ui.onrender.com,http://localhost:5173,http://127.0.0.1:5173
+      - key: MAX_RETRIES
+        value: "1"
+
+  - type: web
+    name: routelab-ui
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    plan: free
+    envVars:
+      - key: VITE_API_URL
+        value: https://routelab-api.onrender.com

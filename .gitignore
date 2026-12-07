@@ -1,0 +1,21 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.db
+node_modules/
+dist/
+*.log
+evaluation/results.json
+backend/routelab_auth.db
+backend/*.db
+
+# Environment and secrets
+.env.*
+!.env.example
+*.pem
+*.key
+
+# TypeScript build artifacts
+*.tsbuildinfo

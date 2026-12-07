@@ -1,0 +1,6 @@
+{"id":"F01","category":"factual","query":"What is the difference between HTTP and HTTPS?","expected":"Explain encryption and certificates."}
+{"id":"R01","category":"reasoning","query":"A train travels 120 km in 2 hours. What is its average speed? Show the calculation.","expected":"60 km/h with calculation."}
+{"id":"C01","category":"code","query":"Write a Python function to check whether a string is a palindrome.","expected":"Correct Python function and edge-case explanation."}
+{"id":"CR01","category":"creative","query":"Write a short product tagline for a reusable water bottle.","expected":"Concise original tagline."}
+{"id":"S01","category":"structured","query":"Given a sales table, write SQL to calculate total revenue by region.","expected":"SELECT region, SUM(revenue) ... GROUP BY region."}
+{"id":"M01","category":"factual","query":"Compare the role of DNS and DHCP, then explain how they work together when a laptop joins a network.","expected":"Accurate multi-step explanation."}
