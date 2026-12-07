@@ -5,7 +5,6 @@ services:
     dockerContext: .
     dockerfilePath: ./backend/Dockerfile
     healthCheckPath: /health
-    plan: free
     envVars:
       - key: DEFAULT_MODEL
         value: mock
